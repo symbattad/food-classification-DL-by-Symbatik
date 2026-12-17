@@ -1,0 +1,17 @@
+# Generated training and validation splits (downloaded at runtime)
+data/train/
+data/val/
+raw_data/
+/content/
+
+# Model weights (large files - share via download link)
+*.pth
+
+# Python and Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
