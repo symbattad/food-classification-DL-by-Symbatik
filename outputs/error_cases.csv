@@ -1,0 +1,77 @@
+filepath,model,true_label,pred_label,all_preds,n_seeds_wrong,mean_pred_prob,mean_true_prob,inspected_filename
+data/test/sushi/IMG_6494.jpg,ResNet18_FineTuned,sushi,waffles,"waffles, waffles, waffles",3,0.9944,0.0055,FT_TRUE_sushi__PRED_waffles__IMG_6494.jpg
+data/test/french_fries/IMG_5443.jpg,ResNet18_FineTuned,french_fries,waffles,"waffles, waffles, waffles",3,0.9174,0.0194,FT_TRUE_french_fries__PRED_waffles__IMG_5443.jpg
+data/test/cake/IMG_1787.jpg,ResNet18_FineTuned,cake,sushi,"sushi, sushi, sushi",3,0.8986,0.0437,FT_TRUE_cake__PRED_sushi__IMG_1787.jpg
+data/test/ramen/IMG_3227.jpg,ResNet18_FineTuned,ramen,waffles,"waffles, waffles, waffles",3,0.8657,0.0151,FT_TRUE_ramen__PRED_waffles__IMG_3227.jpg
+data/test/cake/IMG_2914.jpg,ResNet18_FineTuned,cake,ramen,"ramen, ramen, ramen",3,0.8561,0.0226,FT_TRUE_cake__PRED_ramen__IMG_2914.jpg
+data/test/ramen/b7be781f-a92d-47cb-a104-e06716157742.jpg,ResNet18_FineTuned,ramen,waffles,"waffles, waffles, waffles",3,0.8503,0.0061,FT_TRUE_ramen__PRED_waffles__b7be781f-a92d-47cb-a104-e06716157742.jpg
+data/test/cake/IMG_0878.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, waffles",3,0.8432,0.0394,FT_TRUE_cake__PRED_waffles__IMG_0878.jpg
+data/test/cake/IMG_4737.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, waffles",3,0.8404,0.009,FT_TRUE_cake__PRED_waffles__IMG_4737.jpg
+data/test/pizza/IMG_7531.jpg,ResNet18_FineTuned,pizza,waffles,"waffles, waffles, waffles",3,0.8351,0.1486,FT_TRUE_pizza__PRED_waffles__IMG_7531.jpg
+data/test/cake/IMG_8223.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, waffles",3,0.8288,0.1069,FT_TRUE_cake__PRED_waffles__IMG_8223.jpg
+data/test/cake/IMG_6195.jpg,ResNet18_FineTuned,cake,ramen,"ramen, ramen, ramen",3,0.826,0.0092,FT_TRUE_cake__PRED_ramen__IMG_6195.jpg
+data/test/waffles/IMG_2109.jpg,ResNet18_FineTuned,waffles,sushi,"sushi, sushi, sushi",3,0.8105,0.1286,FT_TRUE_waffles__PRED_sushi__IMG_2109.jpg
+data/test/waffles/20190306_210949.jpg,ResNet18_FineTuned,waffles,french_fries,"french_fries, french_fries, french_fries",3,0.7966,0.0088,FT_TRUE_waffles__PRED_french_fries__20190306_210949.jpg
+data/test/cake/IMG_0342.jpg,ResNet18_FineTuned,cake,sushi,"sushi, sushi, sushi",3,0.7927,0.0962,FT_TRUE_cake__PRED_sushi__IMG_0342.jpg
+data/test/cake/IMG_8796.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, waffles",3,0.7823,0.1473,FT_TRUE_cake__PRED_waffles__IMG_8796.jpg
+data/test/pizza/IMG_5653.jpg,ResNet18_FineTuned,pizza,cake,"cake, cake, cake",3,0.7729,0.0361,FT_TRUE_pizza__PRED_cake__IMG_5653.jpg
+data/test/cake/IMG_2915.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, waffles",3,0.7113,0.0199,FT_TRUE_cake__PRED_waffles__IMG_2915.jpg
+data/test/ramen/c5bc493b-ebe2-4b14-91e5-886d5b791698.jpg,ResNet18_FineTuned,ramen,french_fries,"french_fries, french_fries, french_fries",3,0.7024,0.0593,FT_TRUE_ramen__PRED_french_fries__c5bc493b-ebe2-4b14-91e5-886d5b791698.jpg
+data/test/cake/IMG_8787.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, waffles",3,0.6648,0.0896,FT_TRUE_cake__PRED_waffles__IMG_8787.jpg
+data/test/pizza/113FA805-9EF8-4603-BF7A-2D98E627ED25.jpg,ResNet18_FineTuned,pizza,sushi,"sushi, sushi, sushi",3,0.6519,0.1045,FT_TRUE_pizza__PRED_sushi__113FA805-9EF8-4603-BF7A-2D98E627ED25.jpg
+data/test/pizza/IMG_4378.jpg,ResNet18_FineTuned,pizza,cake,"cake, cake, cake",3,0.6494,0.0642,FT_TRUE_pizza__PRED_cake__IMG_4378.jpg
+data/test/cake/55d0dfe1-1e0c-46b5-a597-d298a8ca4dab.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, waffles",3,0.6168,0.3067,FT_TRUE_cake__PRED_waffles__55d0dfe1-1e0c-46b5-a597-d298a8ca4dab.jpg
+data/test/cake/IMG_5776.jpg,ResNet18_FineTuned,cake,ramen,"ramen, waffles, ramen",3,0.6091,0.037,FT_TRUE_cake__PRED_ramen__IMG_5776.jpg
+data/test/cake/IMG_4439.jpg,ResNet18_FineTuned,cake,pizza,"waffles, sushi, pizza",3,0.6029,0.0033,FT_TRUE_cake__PRED_pizza__IMG_4439.jpg
+data/test/ramen/96E66A22-B08F-43D9-BDE0-63DF4BB4C5B1.jpg,ResNet18_FineTuned,ramen,waffles,"cake, waffles, waffles",3,0.5912,0.0966,FT_TRUE_ramen__PRED_waffles__96E66A22-B08F-43D9-BDE0-63DF4BB4C5B1.jpg
+data/test/cake/IMG_9194.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, ramen",3,0.581,0.1128,FT_TRUE_cake__PRED_waffles__IMG_9194.jpg
+data/test/ramen/IMG_5786.jpg,ResNet18_FineTuned,ramen,cake,"cake, cake, waffles",3,0.5674,0.016,FT_TRUE_ramen__PRED_cake__IMG_5786.jpg
+data/test/french_fries/IMG_5509.jpg,ResNet18_FineTuned,french_fries,cake,"cake, cake, cake",3,0.5601,0.303,FT_TRUE_french_fries__PRED_cake__IMG_5509.jpg
+data/test/cake/IMG_7023.jpg,ResNet18_FineTuned,cake,pizza,"pizza, ramen, pizza",3,0.5471,0.035,FT_TRUE_cake__PRED_pizza__IMG_7023.jpg
+data/test/ramen/IMG_3004.jpg,ResNet18_FineTuned,ramen,waffles,"waffles, waffles, waffles",3,0.533,0.0785,FT_TRUE_ramen__PRED_waffles__IMG_3004.jpg
+data/test/ramen/IMG_2741.jpg,ResNet18_FineTuned,ramen,cake,"cake, cake, french_fries",3,0.5299,0.1072,FT_TRUE_ramen__PRED_cake__IMG_2741.jpg
+data/test/cake/IMG_9190.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles, ramen",3,0.4858,0.2089,FT_TRUE_cake__PRED_waffles__IMG_9190.jpg
+data/test/french_fries/1BD7ADBE-D038-4225-BE80-582DFF576630.jpg,ResNet18_FineTuned,french_fries,waffles,"waffles, waffles, waffles",3,0.4846,0.1088,FT_TRUE_french_fries__PRED_waffles__1BD7ADBE-D038-4225-BE80-582DFF576630.jpg
+data/test/french_fries/IMG_7660.jpg,ResNet18_FineTuned,french_fries,sushi,"sushi, sushi, sushi",3,0.4815,0.2443,FT_TRUE_french_fries__PRED_sushi__IMG_7660.jpg
+data/test/pizza/IMG_9824 Copy.jpg,ResNet18_FineTuned,pizza,ramen,"ramen, ramen",2,0.8431,0.1432,FT_TRUE_pizza__PRED_ramen__IMG_9824 Copy.jpg
+data/test/cake/IMG_8571.jpg,ResNet18_FineTuned,cake,sushi,"sushi, sushi",2,0.8376,0.1032,FT_TRUE_cake__PRED_sushi__IMG_8571.jpg
+data/test/pizza/IMG_8535.png,ResNet18_FineTuned,pizza,sushi,"sushi, sushi",2,0.8213,0.0546,FT_TRUE_pizza__PRED_sushi__IMG_8535.png
+data/test/sushi/IMG_7741.jpg,ResNet18_FineTuned,sushi,cake,"cake, cake",2,0.7671,0.2169,FT_TRUE_sushi__PRED_cake__IMG_7741.jpg
+data/test/ramen/IMG_7373.jpg,ResNet18_FineTuned,ramen,waffles,"waffles, waffles",2,0.7132,0.1731,FT_TRUE_ramen__PRED_waffles__IMG_7373.jpg
+data/test/cake/IMG_2579.jpg,ResNet18_FineTuned,cake,sushi,"sushi, sushi",2,0.6551,0.3115,FT_TRUE_cake__PRED_sushi__IMG_2579.jpg
+data/test/ramen/IMG_9703.jpg,ResNet18_FineTuned,ramen,waffles,"waffles, waffles",2,0.6497,0.225,FT_TRUE_ramen__PRED_waffles__IMG_9703.jpg
+data/test/cake/IMG_8036 Copy.jpg,ResNet18_FineTuned,cake,french_fries,"french_fries, french_fries",2,0.6247,0.1622,FT_TRUE_cake__PRED_french_fries__IMG_8036 Copy.jpg
+data/test/french_fries/IMG_6465.jpg,ResNet18_FineTuned,french_fries,sushi,"sushi, sushi",2,0.6141,0.2492,FT_TRUE_french_fries__PRED_sushi__IMG_6465.jpg
+data/test/french_fries/C53DE2F2-AF66-49DA-8397-6FC52955EB69.jpg,ResNet18_FineTuned,french_fries,cake,"cake, cake",2,0.5977,0.2104,FT_TRUE_french_fries__PRED_cake__C53DE2F2-AF66-49DA-8397-6FC52955EB69.jpg
+data/test/cake/IMG_4440.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles",2,0.5927,0.3011,FT_TRUE_cake__PRED_waffles__IMG_4440.jpg
+data/test/cake/IMG_4346.jpg,ResNet18_FineTuned,cake,pizza,"waffles, pizza",2,0.5832,0.1263,FT_TRUE_cake__PRED_pizza__IMG_4346.jpg
+data/test/sushi/IMG_5067.jpg,ResNet18_FineTuned,sushi,waffles,"waffles, waffles",2,0.5818,0.1504,FT_TRUE_sushi__PRED_waffles__IMG_5067.jpg
+data/test/sushi/IMG_4573.jpg,ResNet18_FineTuned,sushi,cake,"cake, waffles",2,0.541,0.3099,FT_TRUE_sushi__PRED_cake__IMG_4573.jpg
+data/test/ramen/IMG_7741 Copy.jpg,ResNet18_FineTuned,ramen,waffles,"waffles, waffles",2,0.5297,0.2521,FT_TRUE_ramen__PRED_waffles__IMG_7741 Copy.jpg
+data/test/cake/IMG_6857.jpg,ResNet18_FineTuned,cake,waffles,"waffles, waffles",2,0.5244,0.1335,FT_TRUE_cake__PRED_waffles__IMG_6857.jpg
+data/test/cake/7d4b38bb-c7ba-4260-8b7d-51ade22bdcf6.jpg,ResNet18_FineTuned,cake,sushi,"sushi, sushi",2,0.5155,0.404,FT_TRUE_cake__PRED_sushi__7d4b38bb-c7ba-4260-8b7d-51ade22bdcf6.jpg
+data/test/french_fries/20201010_174206.jpg,ResNet18_FineTuned,french_fries,cake,"sushi, cake",2,0.5135,0.1816,FT_TRUE_french_fries__PRED_cake__20201010_174206.jpg
+data/test/ramen/IMG_3235.jpg,ResNet18_FineTuned,ramen,waffles,"waffles, waffles",2,0.4754,0.3535,FT_TRUE_ramen__PRED_waffles__IMG_3235.jpg
+data/test/pizza/28A04952-29D9-4674-8D97-168875CD6D3C.jpg,ResNet18_FineTuned,pizza,sushi,"sushi, waffles",2,0.3812,0.2289,FT_TRUE_pizza__PRED_sushi__28A04952-29D9-4674-8D97-168875CD6D3C.jpg
+data/test/ramen/IMG_5018.jpg,ResNet18_FineTuned,ramen,french_fries,"french_fries, french_fries",2,0.3341,0.2259,FT_TRUE_ramen__PRED_french_fries__IMG_5018.jpg
+data/test/cake/IMG_7527.jpg,ResNet18_FineTuned,cake,pizza,pizza,1,0.7924,0.1,FT_TRUE_cake__PRED_pizza__IMG_7527.jpg
+data/test/cake/IMG_9772.jpg,ResNet18_FineTuned,cake,waffles,waffles,1,0.792,0.1846,FT_TRUE_cake__PRED_waffles__IMG_9772.jpg
+data/test/sushi/IMG_3575.jpg,ResNet18_FineTuned,sushi,ramen,ramen,1,0.7062,0.2718,FT_TRUE_sushi__PRED_ramen__IMG_3575.jpg
+data/test/cake/56bf0467-8775-46f3-89c2-6caa3681a3a6.jpg,ResNet18_FineTuned,cake,sushi,sushi,1,0.6974,0.1806,FT_TRUE_cake__PRED_sushi__56bf0467-8775-46f3-89c2-6caa3681a3a6.jpg
+data/test/sushi/IMG_9837.jpg,ResNet18_FineTuned,sushi,cake,cake,1,0.6804,0.1815,FT_TRUE_sushi__PRED_cake__IMG_9837.jpg
+data/test/sushi/IMG_7324.jpg,ResNet18_FineTuned,sushi,pizza,pizza,1,0.6198,0.2844,FT_TRUE_sushi__PRED_pizza__IMG_7324.jpg
+data/test/cake/IMG_2018.jpg,ResNet18_FineTuned,cake,pizza,pizza,1,0.5979,0.3056,FT_TRUE_cake__PRED_pizza__IMG_2018.jpg
+data/test/waffles/IMG_8006.jpg,ResNet18_FineTuned,waffles,sushi,sushi,1,0.5626,0.242,FT_TRUE_waffles__PRED_sushi__IMG_8006.jpg
+data/test/ramen/IMG_3523.jpg,ResNet18_FineTuned,ramen,cake,cake,1,0.5615,0.3816,FT_TRUE_ramen__PRED_cake__IMG_3523.jpg
+data/test/cake/IMG_0340.jpg,ResNet18_FineTuned,cake,sushi,sushi,1,0.5366,0.3931,FT_TRUE_cake__PRED_sushi__IMG_0340.jpg
+data/test/french_fries/IMG_8476.jpg,ResNet18_FineTuned,french_fries,waffles,waffles,1,0.5281,0.338,FT_TRUE_french_fries__PRED_waffles__IMG_8476.jpg
+data/test/french_fries/IMG_2702.jpg,ResNet18_FineTuned,french_fries,waffles,waffles,1,0.5267,0.1726,FT_TRUE_french_fries__PRED_waffles__IMG_2702.jpg
+data/test/cake/IMG_0548.jpg,ResNet18_FineTuned,cake,waffles,waffles,1,0.5172,0.4229,FT_TRUE_cake__PRED_waffles__IMG_0548.jpg
+data/test/sushi/IMG_4570.jpg,ResNet18_FineTuned,sushi,waffles,waffles,1,0.4921,0.4895,FT_TRUE_sushi__PRED_waffles__IMG_4570.jpg
+data/test/ramen/IMG_8667.jpg,ResNet18_FineTuned,ramen,waffles,waffles,1,0.488,0.3257,FT_TRUE_ramen__PRED_waffles__IMG_8667.jpg
+data/test/cake/IMG_1859.jpg,ResNet18_FineTuned,cake,pizza,pizza,1,0.486,0.3519,FT_TRUE_cake__PRED_pizza__IMG_1859.jpg
+data/test/french_fries/IMG_0307.jpg,ResNet18_FineTuned,french_fries,sushi,sushi,1,0.4602,0.2764,FT_TRUE_french_fries__PRED_sushi__IMG_0307.jpg
+data/test/cake/459b4240-987f-46a2-960d-a6086553991e.jpg,ResNet18_FineTuned,cake,sushi,sushi,1,0.4567,0.3904,FT_TRUE_cake__PRED_sushi__459b4240-987f-46a2-960d-a6086553991e.jpg
+data/test/ramen/IMG_7378.jpg,ResNet18_FineTuned,ramen,cake,cake,1,0.4533,0.3364,FT_TRUE_ramen__PRED_cake__IMG_7378.jpg
+data/test/cake/IMG_4653.jpg,ResNet18_FineTuned,cake,waffles,waffles,1,0.3734,0.2529,FT_TRUE_cake__PRED_waffles__IMG_4653.jpg
+data/test/cake/IMG_8541.jpg,ResNet18_FineTuned,cake,sushi,sushi,1,0.3295,0.1892,FT_TRUE_cake__PRED_sushi__IMG_8541.jpg

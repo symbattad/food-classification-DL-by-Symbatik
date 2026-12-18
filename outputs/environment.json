@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-17T13:27:25",
+  "git_commit": "dbbae80",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "PIL": "13.0.0",
+  "ImageHash": "5.0.3",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "cuda_version": "13.0"
+}

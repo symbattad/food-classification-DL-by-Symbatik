@@ -1,0 +1,9 @@
+experiment,test_accuracy,test_macro_f1
+small_cnn_seed42,0.3267,0.2978
+small_cnn_seed123,0.34,0.3239
+small_cnn_seed2026,0.2933,0.2375
+resnet18_ft_seed42,0.6533,0.6644
+resnet18_ft_seed123,0.6333,0.6477
+resnet18_ft_seed2026,0.6133,0.6196
+resnet18_frozen_seed42,0.6333,0.6353
+resnet18_ft_no_aug_seed42,0.6733,0.6806

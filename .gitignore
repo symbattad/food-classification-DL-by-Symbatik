@@ -15,3 +15,6 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Copies of misclassified test images (duplicates of data/test/)
+outputs/errors_to_inspect/

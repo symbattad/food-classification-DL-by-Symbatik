@@ -1,0 +1,77 @@
+inspected_filename,filepath,model,true_label,pred_label,n_seeds_wrong,mean_pred_prob,cause,comment
+FT_TRUE_sushi__PRED_waffles__IMG_6494.jpg,data/test/sushi/IMG_6494.jpg,ResNet18_FineTuned,sushi,waffles,3,0.9944,background,large bouquet of roses dominates upper half above baked sushi rolls
+FT_TRUE_french_fries__PRED_waffles__IMG_5443.jpg,data/test/french_fries/IMG_5443.jpg,ResNet18_FineTuned,french_fries,waffles,3,0.9174,background,crowded fast-food tray with big drink cups and wrapped burgers
+FT_TRUE_cake__PRED_sushi__IMG_1787.jpg,data/test/cake/IMG_1787.jpg,ResNet18_FineTuned,cake,sushi,3,0.8986,look_alike,small cake slices arranged on dark drizzled platter resemble sushi
+FT_TRUE_ramen__PRED_waffles__IMG_3227.jpg,data/test/ramen/IMG_3227.jpg,ResNet18_FineTuned,ramen,waffles,3,0.8657,background,person hands and side dishes dominate table while ramen is in corner
+FT_TRUE_cake__PRED_ramen__IMG_2914.jpg,data/test/cake/IMG_2914.jpg,ResNet18_FineTuned,cake,ramen,3,0.8561,look_alike,round pale glazed tart in dark pan top-down resembles bowl of broth
+FT_TRUE_ramen__PRED_waffles__b7be781f-a92d-47cb-a104-e06716157742.jpg,data/test/ramen/b7be781f-a92d-47cb-a104-e06716157742.jpg,ResNet18_FineTuned,ramen,waffles,3,0.8503,background,person and side plates fill frame while ramen bowl is small
+FT_TRUE_cake__PRED_waffles__IMG_0878.jpg,data/test/cake/IMG_0878.jpg,ResNet18_FineTuned,cake,waffles,3,0.8432,look_alike,golden baked sponge pieces with cream share color and pastry texture with waffles
+FT_TRUE_cake__PRED_waffles__IMG_4737.jpg,data/test/cake/IMG_4737.jpg,ResNet18_FineTuned,cake,waffles,3,0.8404,look_alike,golden baked crumble bars and pie slices share warm pastry color with waffles
+FT_TRUE_pizza__PRED_waffles__IMG_7531.jpg,data/test/pizza/IMG_7531.jpg,ResNet18_FineTuned,pizza,waffles,3,0.8351,other,domain shift raw unbaked homemade pizza with square unmelted cheese cubes
+FT_TRUE_cake__PRED_waffles__IMG_8223.jpg,data/test/cake/IMG_8223.jpg,ResNet18_FineTuned,cake,waffles,3,0.8288,background,cluttered kitchen table with butter dish plastic bag and purple tray
+FT_TRUE_cake__PRED_ramen__IMG_6195.jpg,data/test/cake/IMG_6195.jpg,ResNet18_FineTuned,cake,ramen,3,0.826,look_alike,round dark baking pan with brown pie top-down resembles ramen bowl
+FT_TRUE_waffles__PRED_sushi__IMG_2109.jpg,data/test/waffles/IMG_2109.jpg,ResNet18_FineTuned,waffles,sushi,3,0.8105,background,waffles inside large black electric waffle maker instead of on plate
+FT_TRUE_waffles__PRED_french_fries__20190306_210949.jpg,data/test/waffles/20190306_210949.jpg,ResNet18_FineTuned,waffles,french_fries,3,0.7966,background,striped sweater and tall paper cup make waffle look like fries cup
+FT_TRUE_cake__PRED_sushi__IMG_0342.jpg,data/test/cake/IMG_0342.jpg,ResNet18_FineTuned,cake,sushi,3,0.7927,angle,extreme close-up of cake surface with green frosting like wasabi
+FT_TRUE_cake__PRED_waffles__IMG_8796.jpg,data/test/cake/IMG_8796.jpg,ResNet18_FineTuned,cake,waffles,3,0.7823,other,domain shift whole plain white cake in bakery box unlike Food-101 cake slices
+FT_TRUE_pizza__PRED_cake__IMG_5653.jpg,data/test/pizza/IMG_5653.jpg,ResNet18_FineTuned,pizza,cake,3,0.7729,background,outdoor cafe chairs dominate frame above pale flat cheese pizza
+FT_TRUE_cake__PRED_waffles__IMG_2915.jpg,data/test/cake/IMG_2915.jpg,ResNet18_FineTuned,cake,waffles,3,0.7113,look_alike,golden-brown baked pie half with crust texture looks like waffles
+FT_TRUE_ramen__PRED_french_fries__c5bc493b-ebe2-4b14-91e5-886d5b791698.jpg,data/test/ramen/c5bc493b-ebe2-4b14-91e5-886d5b791698.jpg,ResNet18_FineTuned,ramen,french_fries,3,0.7024,background,person mug side plates and chopsticks dominate around ramen bowl
+FT_TRUE_cake__PRED_waffles__IMG_8787.jpg,data/test/cake/IMG_8787.jpg,ResNet18_FineTuned,cake,waffles,3,0.6648,look_alike,round cake topped with golden cookie chunks resembles waffle texture
+FT_TRUE_pizza__PRED_sushi__113FA805-9EF8-4603-BF7A-2D98E627ED25.jpg,data/test/pizza/113FA805-9EF8-4603-BF7A-2D98E627ED25.jpg,ResNet18_FineTuned,pizza,sushi,3,0.6519,angle,sideways rotated photo with two small pizza slices on busy table
+FT_TRUE_pizza__PRED_cake__IMG_4378.jpg,data/test/pizza/IMG_4378.jpg,ResNet18_FineTuned,pizza,cake,3,0.6494,look_alike,single small thick-crust pizza piece on napkin looks like pastry
+FT_TRUE_cake__PRED_waffles__55d0dfe1-1e0c-46b5-a597-d298a8ca4dab.jpg,data/test/cake/55d0dfe1-1e0c-46b5-a597-d298a8ca4dab.jpg,ResNet18_FineTuned,cake,waffles,3,0.6168,other,domain shift whole decorated birthday cake with text unlike Food-101 cake slices
+FT_TRUE_cake__PRED_ramen__IMG_5776.jpg,data/test/cake/IMG_5776.jpg,ResNet18_FineTuned,cake,ramen,3,0.6091,look_alike,round dark baking pan with cream domes top-down looks like bowl
+FT_TRUE_cake__PRED_pizza__IMG_4439.jpg,data/test/cake/IMG_4439.jpg,ResNet18_FineTuned,cake,pizza,3,0.6029,other,domain shift plates of powdered-sugar square pastries unlike Food-101 cake slices
+FT_TRUE_ramen__PRED_waffles__96E66A22-B08F-43D9-BDE0-63DF4BB4C5B1.jpg,data/test/ramen/96E66A22-B08F-43D9-BDE0-63DF4BB4C5B1.jpg,ResNet18_FineTuned,ramen,waffles,3,0.5912,background,two bowls spoons fried cutlet and kimchi clutter top-down frame
+FT_TRUE_cake__PRED_waffles__IMG_9194.jpg,data/test/cake/IMG_9194.jpg,ResNet18_FineTuned,cake,waffles,3,0.581,look_alike,thin golden crust tart slice with whipped cream looks like waffle
+FT_TRUE_ramen__PRED_cake__IMG_5786.jpg,data/test/ramen/IMG_5786.jpg,ResNet18_FineTuned,ramen,cake,3,0.5674,background,person in bright pink jacket and white table dominate blurry bowl
+FT_TRUE_french_fries__PRED_cake__IMG_5509.jpg,data/test/french_fries/IMG_5509.jpg,ResNet18_FineTuned,french_fries,cake,3,0.5601,background,metal wire fryer basket and glassware partially hide the fries
+FT_TRUE_cake__PRED_pizza__IMG_7023.jpg,data/test/cake/IMG_7023.jpg,ResNet18_FineTuned,cake,pizza,3,0.5471,look_alike,round yellow custard tart with red berries top-down looks like pizza
+FT_TRUE_ramen__PRED_waffles__IMG_3004.jpg,data/test/ramen/IMG_3004.jpg,ResNet18_FineTuned,ramen,waffles,3,0.533,label_error,tofu soup without visible noodles does not match ramen rule in README
+FT_TRUE_ramen__PRED_cake__IMG_2741.jpg,data/test/ramen/IMG_2741.jpg,ResNet18_FineTuned,ramen,cake,3,0.5299,background,person in gray sweater takes up upper half above small ramen bowl
+FT_TRUE_cake__PRED_waffles__IMG_9190.jpg,data/test/cake/IMG_9190.jpg,ResNet18_FineTuned,cake,waffles,3,0.4858,look_alike,repeating whipped cream swirls and golden tart rim look like waffle
+FT_TRUE_french_fries__PRED_waffles__1BD7ADBE-D038-4225-BE80-582DFF576630.jpg,data/test/french_fries/1BD7ADBE-D038-4225-BE80-582DFF576630.jpg,ResNet18_FineTuned,french_fries,waffles,3,0.4846,background,fast-food tray burger box wrapper and sauce clutter frame
+FT_TRUE_french_fries__PRED_sushi__IMG_7660.jpg,data/test/french_fries/IMG_7660.jpg,ResNet18_FineTuned,french_fries,sushi,3,0.4815,background,black tray wrapped burger yellow sauce packets and paper bags clutter frame
+FT_TRUE_pizza__PRED_ramen__IMG_9824 Copy.jpg,data/test/pizza/IMG_9824 Copy.jpg,ResNet18_FineTuned,pizza,ramen,2,0.8431,,
+FT_TRUE_cake__PRED_sushi__IMG_8571.jpg,data/test/cake/IMG_8571.jpg,ResNet18_FineTuned,cake,sushi,2,0.8376,,
+FT_TRUE_pizza__PRED_sushi__IMG_8535.png,data/test/pizza/IMG_8535.png,ResNet18_FineTuned,pizza,sushi,2,0.8213,,
+FT_TRUE_sushi__PRED_cake__IMG_7741.jpg,data/test/sushi/IMG_7741.jpg,ResNet18_FineTuned,sushi,cake,2,0.7671,,
+FT_TRUE_ramen__PRED_waffles__IMG_7373.jpg,data/test/ramen/IMG_7373.jpg,ResNet18_FineTuned,ramen,waffles,2,0.7132,,
+FT_TRUE_cake__PRED_sushi__IMG_2579.jpg,data/test/cake/IMG_2579.jpg,ResNet18_FineTuned,cake,sushi,2,0.6551,,
+FT_TRUE_ramen__PRED_waffles__IMG_9703.jpg,data/test/ramen/IMG_9703.jpg,ResNet18_FineTuned,ramen,waffles,2,0.6497,,
+FT_TRUE_cake__PRED_french_fries__IMG_8036 Copy.jpg,data/test/cake/IMG_8036 Copy.jpg,ResNet18_FineTuned,cake,french_fries,2,0.6247,,
+FT_TRUE_french_fries__PRED_sushi__IMG_6465.jpg,data/test/french_fries/IMG_6465.jpg,ResNet18_FineTuned,french_fries,sushi,2,0.6141,,
+FT_TRUE_french_fries__PRED_cake__C53DE2F2-AF66-49DA-8397-6FC52955EB69.jpg,data/test/french_fries/C53DE2F2-AF66-49DA-8397-6FC52955EB69.jpg,ResNet18_FineTuned,french_fries,cake,2,0.5977,,
+FT_TRUE_cake__PRED_waffles__IMG_4440.jpg,data/test/cake/IMG_4440.jpg,ResNet18_FineTuned,cake,waffles,2,0.5927,,
+FT_TRUE_cake__PRED_pizza__IMG_4346.jpg,data/test/cake/IMG_4346.jpg,ResNet18_FineTuned,cake,pizza,2,0.5832,,
+FT_TRUE_sushi__PRED_waffles__IMG_5067.jpg,data/test/sushi/IMG_5067.jpg,ResNet18_FineTuned,sushi,waffles,2,0.5818,,
+FT_TRUE_sushi__PRED_cake__IMG_4573.jpg,data/test/sushi/IMG_4573.jpg,ResNet18_FineTuned,sushi,cake,2,0.541,,
+FT_TRUE_ramen__PRED_waffles__IMG_7741 Copy.jpg,data/test/ramen/IMG_7741 Copy.jpg,ResNet18_FineTuned,ramen,waffles,2,0.5297,,
+FT_TRUE_cake__PRED_waffles__IMG_6857.jpg,data/test/cake/IMG_6857.jpg,ResNet18_FineTuned,cake,waffles,2,0.5244,,
+FT_TRUE_cake__PRED_sushi__7d4b38bb-c7ba-4260-8b7d-51ade22bdcf6.jpg,data/test/cake/7d4b38bb-c7ba-4260-8b7d-51ade22bdcf6.jpg,ResNet18_FineTuned,cake,sushi,2,0.5155,,
+FT_TRUE_french_fries__PRED_cake__20201010_174206.jpg,data/test/french_fries/20201010_174206.jpg,ResNet18_FineTuned,french_fries,cake,2,0.5135,,
+FT_TRUE_ramen__PRED_waffles__IMG_3235.jpg,data/test/ramen/IMG_3235.jpg,ResNet18_FineTuned,ramen,waffles,2,0.4754,,
+FT_TRUE_pizza__PRED_sushi__28A04952-29D9-4674-8D97-168875CD6D3C.jpg,data/test/pizza/28A04952-29D9-4674-8D97-168875CD6D3C.jpg,ResNet18_FineTuned,pizza,sushi,2,0.3812,,
+FT_TRUE_ramen__PRED_french_fries__IMG_5018.jpg,data/test/ramen/IMG_5018.jpg,ResNet18_FineTuned,ramen,french_fries,2,0.3341,,
+FT_TRUE_cake__PRED_pizza__IMG_7527.jpg,data/test/cake/IMG_7527.jpg,ResNet18_FineTuned,cake,pizza,1,0.7924,,
+FT_TRUE_cake__PRED_waffles__IMG_9772.jpg,data/test/cake/IMG_9772.jpg,ResNet18_FineTuned,cake,waffles,1,0.792,,
+FT_TRUE_sushi__PRED_ramen__IMG_3575.jpg,data/test/sushi/IMG_3575.jpg,ResNet18_FineTuned,sushi,ramen,1,0.7062,,
+FT_TRUE_cake__PRED_sushi__56bf0467-8775-46f3-89c2-6caa3681a3a6.jpg,data/test/cake/56bf0467-8775-46f3-89c2-6caa3681a3a6.jpg,ResNet18_FineTuned,cake,sushi,1,0.6974,,
+FT_TRUE_sushi__PRED_cake__IMG_9837.jpg,data/test/sushi/IMG_9837.jpg,ResNet18_FineTuned,sushi,cake,1,0.6804,,
+FT_TRUE_sushi__PRED_pizza__IMG_7324.jpg,data/test/sushi/IMG_7324.jpg,ResNet18_FineTuned,sushi,pizza,1,0.6198,,
+FT_TRUE_cake__PRED_pizza__IMG_2018.jpg,data/test/cake/IMG_2018.jpg,ResNet18_FineTuned,cake,pizza,1,0.5979,,
+FT_TRUE_waffles__PRED_sushi__IMG_8006.jpg,data/test/waffles/IMG_8006.jpg,ResNet18_FineTuned,waffles,sushi,1,0.5626,,
+FT_TRUE_ramen__PRED_cake__IMG_3523.jpg,data/test/ramen/IMG_3523.jpg,ResNet18_FineTuned,ramen,cake,1,0.5615,,
+FT_TRUE_cake__PRED_sushi__IMG_0340.jpg,data/test/cake/IMG_0340.jpg,ResNet18_FineTuned,cake,sushi,1,0.5366,,
+FT_TRUE_french_fries__PRED_waffles__IMG_8476.jpg,data/test/french_fries/IMG_8476.jpg,ResNet18_FineTuned,french_fries,waffles,1,0.5281,,
+FT_TRUE_french_fries__PRED_waffles__IMG_2702.jpg,data/test/french_fries/IMG_2702.jpg,ResNet18_FineTuned,french_fries,waffles,1,0.5267,,
+FT_TRUE_cake__PRED_waffles__IMG_0548.jpg,data/test/cake/IMG_0548.jpg,ResNet18_FineTuned,cake,waffles,1,0.5172,,
+FT_TRUE_sushi__PRED_waffles__IMG_4570.jpg,data/test/sushi/IMG_4570.jpg,ResNet18_FineTuned,sushi,waffles,1,0.4921,,
+FT_TRUE_ramen__PRED_waffles__IMG_8667.jpg,data/test/ramen/IMG_8667.jpg,ResNet18_FineTuned,ramen,waffles,1,0.488,,
+FT_TRUE_cake__PRED_pizza__IMG_1859.jpg,data/test/cake/IMG_1859.jpg,ResNet18_FineTuned,cake,pizza,1,0.486,,
+FT_TRUE_french_fries__PRED_sushi__IMG_0307.jpg,data/test/french_fries/IMG_0307.jpg,ResNet18_FineTuned,french_fries,sushi,1,0.4602,,
+FT_TRUE_cake__PRED_sushi__459b4240-987f-46a2-960d-a6086553991e.jpg,data/test/cake/459b4240-987f-46a2-960d-a6086553991e.jpg,ResNet18_FineTuned,cake,sushi,1,0.4567,,
+FT_TRUE_ramen__PRED_cake__IMG_7378.jpg,data/test/ramen/IMG_7378.jpg,ResNet18_FineTuned,ramen,cake,1,0.4533,,
+FT_TRUE_cake__PRED_waffles__IMG_4653.jpg,data/test/cake/IMG_4653.jpg,ResNet18_FineTuned,cake,waffles,1,0.3734,,
+FT_TRUE_cake__PRED_sushi__IMG_8541.jpg,data/test/cake/IMG_8541.jpg,ResNet18_FineTuned,cake,sushi,1,0.3295,,
