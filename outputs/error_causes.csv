@@ -28,7 +28,7 @@ FT_TRUE_cake__PRED_waffles__IMG_9194.jpg,data/test/cake/IMG_9194.jpg,ResNet18_Fi
 FT_TRUE_ramen__PRED_cake__IMG_5786.jpg,data/test/ramen/IMG_5786.jpg,ResNet18_FineTuned,ramen,cake,3,0.5674,background,person in bright pink jacket and white table dominate blurry bowl
 FT_TRUE_french_fries__PRED_cake__IMG_5509.jpg,data/test/french_fries/IMG_5509.jpg,ResNet18_FineTuned,french_fries,cake,3,0.5601,background,metal wire fryer basket and glassware partially hide the fries
 FT_TRUE_cake__PRED_pizza__IMG_7023.jpg,data/test/cake/IMG_7023.jpg,ResNet18_FineTuned,cake,pizza,3,0.5471,look_alike,round yellow custard tart with red berries top-down looks like pizza
-FT_TRUE_ramen__PRED_waffles__IMG_3004.jpg,data/test/ramen/IMG_3004.jpg,ResNet18_FineTuned,ramen,waffles,3,0.533,label_error,tofu soup without visible noodles does not match ramen rule in README
+FT_TRUE_ramen__PRED_waffles__IMG_3004.jpg,data/test/ramen/IMG_3004.jpg,ResNet18_FineTuned,ramen,waffles,3,0.533,background,ramen bowl with noodles and cheese is in corner while person and hands fill most of frame
 FT_TRUE_ramen__PRED_cake__IMG_2741.jpg,data/test/ramen/IMG_2741.jpg,ResNet18_FineTuned,ramen,cake,3,0.5299,background,person in gray sweater takes up upper half above small ramen bowl
 FT_TRUE_cake__PRED_waffles__IMG_9190.jpg,data/test/cake/IMG_9190.jpg,ResNet18_FineTuned,cake,waffles,3,0.4858,look_alike,repeating whipped cream swirls and golden tart rim look like waffle
 FT_TRUE_french_fries__PRED_waffles__1BD7ADBE-D038-4225-BE80-582DFF576630.jpg,data/test/french_fries/1BD7ADBE-D038-4225-BE80-582DFF576630.jpg,ResNet18_FineTuned,french_fries,waffles,3,0.4846,background,fast-food tray burger box wrapper and sauce clutter frame
